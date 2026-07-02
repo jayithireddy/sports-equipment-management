@@ -1,0 +1,11 @@
+target/
+*.class
+.classpath
+.project
+.settings/
+*.iml
+.idea/
+nbproject/private/
+build/
+*.log
+.DS_Store
